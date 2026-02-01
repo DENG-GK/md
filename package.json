@@ -1,0 +1,18 @@
+{
+  "name": "md-reader",
+  "version": "1.0.0",
+  "description": "计算机视觉教学文档阅读器 - 暗黑科技风",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "keywords": ["markdown", "reader", "opencv", "tutorial"],
+  "license": "MIT"
+}
